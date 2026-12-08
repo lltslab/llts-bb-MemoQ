@@ -3,11 +3,11 @@
 		<TargetFramework>net8.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
-		<Product>memoQ Work Start OAJ678d6c1c</Product>
-		<PackageId>OAJ678d6c1c.MemoQ.WorkStart</PackageId>
+		<Product>memoQ Work Start LLS 2026</Product>
+		<PackageId>LLS.MemoQ.WorkStart.OAJ20261208</PackageId>
 		<Description>Computer-assisted translation</Description>
 		<Version>1.5.16</Version>
-		<AssemblyName>OAJ678d6c1c.MemoQ.WorkStart</AssemblyName>
+		<AssemblyName>LLS.MemoQ.WorkStart.OAJ20261208</AssemblyName>
 		<LangVersion>12</LangVersion>
 	</PropertyGroup>
 	<ItemGroup>
